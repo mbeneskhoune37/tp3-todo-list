@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/todo.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 id="bienvenue">Ma liste de tâches</h1>
+    <a href="login.html" id="deconnexion">Déconnexion</a>
+  </header>
+
+  <main class="carte">
+    <form id="form-tache">
+      <input type="text" id="nouvelle-tache" placeholder="Nouvelle tâche…">
+      <button type="submit">Ajouter</button>
+    </form>
+    <p id="message"></p>
+
+    <div class="filtres">
+      <button type="button" class="filtre actif" data-filtre="toutes">Toutes</button>
+      <button type="button" class="filtre" data-filtre="afaire">À faire</button>
+      <button type="button" class="filtre" data-filtre="terminees">Terminées</button>
+    </div>
+
+    <p id="chargement">Chargement des tâches…</p>
+    <ul id="liste"></ul>
+    <p id="compteur"></p>
+  </main>
+</body>
+</html>

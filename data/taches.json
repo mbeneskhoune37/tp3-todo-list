@@ -1,0 +1,6 @@
+[
+  { "texte": "Relire le chapitre 3", "terminee": true },
+  { "texte": "Finir l'exercice du feu tricolore", "terminee": false },
+  { "texte": "Préparer le TP de JavaScript", "terminee": false },
+  { "texte": "Mettre à jour mon portfolio", "terminee": false }
+]
